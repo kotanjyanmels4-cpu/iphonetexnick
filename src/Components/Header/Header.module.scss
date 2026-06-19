@@ -1,0 +1,61 @@
+header {
+    padding: 16px 0;
+    .menu {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    
+        .search {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            background-color: #F5F5F5;
+            width: 372px;
+            height: 56px;
+            border-radius: 8px;
+            border: none;
+            .buttn {
+                border: none;
+                outline: none;
+                background-color: transparent;
+                margin-left: 20px;
+                margin-top: 7px;
+                cursor: pointer;
+            }
+            .mainInput {
+                background-color: transparent;
+                border: none;
+                outline: none;
+                color: #656565;
+                font-size: 14px;
+                font-family: "Inter", sans-serif;
+                font-weight: 500;
+                width: 100%;
+            }
+        }
+        nav {
+            ul {
+                display: flex;
+                gap: 52px;
+                a{
+                    color: #656565;
+                font-size: 16px;
+                font-family: "Inter", sans-serif;
+                font-weight: 500;
+                &:hover {
+                    color: black;
+                }
+                }
+            }
+        }
+        .icons { 
+            display: flex;
+            gap: 24px;
+        }
+        .iconBtn {
+            cursor: pointer;
+            border: none;
+            background-color: transparent;
+        }
+    }
+}

@@ -1,0 +1,50 @@
+@import "./../../variable.scss";
+
+.footer {
+    background-color: $blackColor;
+    padding: 104px 0;
+
+    .footerBlocks {
+        display: flex;
+        gap: 113px;
+        justify-content: space-between;
+        height: 296px;
+
+        .footerFirstBlock {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 384px;
+
+            .footerLogo {
+                display: flex;
+                flex-direction: column;
+                row-gap: 24px;
+                align-items: start;
+
+                p {
+                    color: $footerTextColor;
+                }
+            }
+
+            .footerSocial {
+                display: flex;
+                gap: 36.33px;
+            }
+        }
+
+        .footerSecondBlock {
+            color: $footerTextColor;
+            width: 295.93px;
+            ul {
+                display: flex;
+                flex-direction: column;
+                margin-top: 8px;
+                gap: 8px;
+                li {
+                    line-height: 32px;
+                }
+            }
+        }
+    }
+}
